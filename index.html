@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Lakshmi ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Dancing+Script:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FLOATING HEARTS -->
+    <div class="floating-hearts">
+        <span>❤️</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>💖</span>
+        <span>💓</span>
+        <span>❤️</span>
+    </div>
+
+
+    <!-- PAGE 1: WELCOME -->
+    <section class="page welcome welcome-redesign active" id="welcome">
+
+        <div class="welcome-hero">
+
+            <p class="welcome-eyebrow">
+                A LITTLE SOMETHING MADE WITH LOVE
+            </p>
+
+            <div class="welcome-heart">♡</div>
+
+            <h1 class="welcome-title">
+                For you,<br>
+                <em>Pooja Kamesh</em>
+            </h1>
+
+            <div class="welcome-gold-line"></div>
+
+            <h2 class="welcome-dedication">
+                To my Lakshmi,
+                <span>❤️ ✨</span>
+            </h2>
+
+            <p class="welcome-message">
+                Some wishes are too special to fit inside a message.<br>
+                So I made you a little world of your own.
+            </p>
+
+            <button class="welcome-open-button" onclick="goTo('balloons')">
+                Open your surprise ✨
+            </button>
+
+            <p class="welcome-footer">
+                A birthday page made just for you
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 2: BALLOONS -->
+    <section class="page celebration-page" id="balloons">
+        <div class="section-content">
+            <p class="eyebrow">A LITTLE BIRTHDAY FUN</p>
+            <h1>Pop the Balloons! </h1>
+
+            <p class="subtitle">
+                Each balloon has a little surprise for you.
+            </p>
+
+            <div class="balloon-area">
+
+                <button class="balloon pink" onclick="popBalloon(this)" aria-label="Pop pink balloon">
+                    <span class="balloon-body"></span>
+                    <span class="balloon-string"></span>
+                </button>
+
+                <button class="balloon purple" onclick="popBalloon(this)" aria-label="Pop purple balloon">
+                    <span class="balloon-body"></span>
+                    <span class="balloon-string"></span>
+                </button>
+
+                <button class="balloon peach" onclick="popBalloon(this)" aria-label="Pop peach balloon">
+                    <span class="balloon-body"></span>
+                    <span class="balloon-string"></span>
+                </button>
+
+                <button class="balloon mint" onclick="popBalloon(this)" aria-label="Pop mint balloon">
+                    <span class="balloon-body"></span>
+                    <span class="balloon-string"></span>
+                </button>
+
+                <button class="balloon blue" onclick="popBalloon(this)" aria-label="Pop blue balloon">
+                    <span class="balloon-body"></span>
+                    <span class="balloon-string"></span>
+                </button>
+
+            </div>
+
+            <p id="balloon-message" class="subtitle">
+                Pop all the balloons! 💕
+            </p>
+
+            <button class="primary-button" onclick="goTo('cake')">
+                Next Surprise 🎂
+            </button>
+        </div>
+    </section>
+
+    <!-- PAGE 3: CAKE -->
+    <section class="page celebration-page" id="cake">
+        <div class="section-content">
+            <p class="eyebrow">MAKE A WISH</p>
+            <h1>A Cake Just for You! 🎂</h1>
+
+            <p class="subtitle">
+                Close your eyes, make a wish and blow out the candle!
+            </p>
+
+            <div class="cake-display">
+                <div class="candle">
+                    <span id="flame" class="flame">🔥</span>
+                    <span class="candle-stick"></span>
+                </div>
+
+                <div class="cake-emoji">🎂</div>
+            </div>
+
+            <button class="primary-button" onclick="blowCandle()">
+                Blow the Candle 🕯️
+            </button>
+
+            <p id="cake-message" class="subtitle"></p>
+
+            <button class="text-button" onclick="goTo('flowers')">
+                Next Surprise 🌸
+            </button>
+        </div>
+    </section>
+
+    <!-- PAGE 4: FLOWERS -->
+    <section class="page celebration-page" id="flowers">
+        <div class="section-content">
+            <p class="eyebrow">SOMETHING BEAUTIFUL FOR YOU</p>
+            <h1>Flowers for You! 🌸</h1>
+
+            <p class="subtitle">
+                Because you deserve all the beautiful things in life.
+            </p>
+
+            <div class="flower-display">
+                💖🌹 🌸 🪷 💐💖
+            </div>
+
+            <button class="primary-button" onclick="goTo('gallery')">
+                See Our Memories 📸
+            </button>
+        </div>
+    </section>
+
+    <!-- PAGE 5: PHOTO GALLERY -->
+    <section class="page gallery-page" id="gallery">
+        <div class="section-content wide-content">
+
+            <p class="eyebrow">LITTLE MOMENTS, BEAUTIFUL MEMORIES</p>
+            <h1>Beautiful Memories ❤️</h1>
+
+            <p class="subtitle">
+                Some moments deserve to be remembered forever.
+            </p>
+
+            <!-- THREE PHOTOS -->
+            <div class="photo-gallery">
+
+                <div class="photo-card">
+                    <img src="photos/01-umbrella-black-and-white.jpeg" alt="Pooja under an umbrella">
+                    <p>A beautiful moment ❤️</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="photos/02-pink-saree-colour.jpeg" alt="Pooja in a pink saree">
+                    <p>Elegance in every frame 🌸</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="photos/03-smile-black-and-white.jpeg" alt="Pooja smiling">
+                    <p>That lovely smile ✨</p>
+                </div>
+
+            </div>
+
+            <!-- OUR PHOTO -->
+            <div class="our-moment">
+                <h2>Our Little Moment ❤️</h2>
+
+                <div class="couple-photo">
+                    <img src="photos/04-our-photo.jpeg" alt="Our photograph together">
+                </div>
+
+                <p>A memory I'll always be grateful for.</p>
+            </div>
+
+            <button class="primary-button" onclick="goTo('letter')">
+                A Letter From My Heart 💌
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 6: BIRTHDAY LETTER -->
+    <section class="page letter-page" id="letter">
+        <div class="letter-paper">
+
+            <div class="letter-icon">💌</div>
+
+            <h1>A Letter From My Heart</h1>
+
+            <p class="letter-intro">
+                Some feelings are too special to leave unspoken. ❤️
+            </p>
+
+            <div class="letter-body">
+
+                <h2>To My Lakshmi, ❤️✨</h2>
+
+                <p>
+                    I don't know how to put everything I feel into words,
+                    but today, on your special day, there are so many things
+                    my heart wants to tell you.
+                </p>
+
+                <p>
+                    Sometimes I sit and think about how beautifully someone
+                    can enter our life and become such an important part of it.
+                    And then, how carelessly we can hurt that same person
+                    without realising how much pain we're causing.
+                    I wish I could go back and change certain things,
+                    take back those words, undo those mistakes, and give you
+                    the happiness you always deserved. But I know life
+                    doesn't give us that chance.
+                </p>
+
+                <p>
+                    Nijanga cheppalante, I never wanted to become a reason
+                    behind your tears. You were someone I always wanted to
+                    see smiling, someone whose happiness genuinely mattered
+                    to me. But somewhere along the way, I became the person
+                    who hurt you the most. And that is something I'll always regret.
+                </p>
+
+                <p>
+                    I don't know what place I have in your life today,
+                    or whether I even have one anymore. Maybe I'm just a
+                    memory now. Maybe you don't even think about me anymore.
+                    And that's okay. I have no right to expect anything from you.
+                    I didn't come here expecting a reply, forgiveness, or
+                    another chance. I just wanted to tell you what my heart
+                    has been holding for so long.
+                </p>
+
+                <p>
+                    Oka vishayam matram nijam, I may not be a part of your
+                    everyday life anymore, but that doesn't mean I stopped
+                    wishing good things for you. Somewhere, silently, I still
+                    hope everything works out beautifully for you.
+                    I hope you achieve every little dream you've ever spoken about.
+                    I hope your parents always have reasons to be proud of you.
+                    I hope life gives you the kind of love, care, respect and
+                    happiness that you never have to question.
+                </p>
+
+                <p>
+                    And if someday you remember me, I hope you don't remember
+                    only the pain I caused. I hope there was at least a little
+                    happiness in the memories we made together.
+                </p>
+
+                <p>
+                    I know saying sorry cannot erase anything.
+                    Maybe my apology has come too late, but it comes from
+                    a heart that genuinely regrets hurting you.
+                    I'm sorry for the times I failed to understand you,
+                    for the moments I made you feel unwanted, and for every
+                    tear that came because of me.
+                </p>
+
+                <p>
+                    Nuv eppudu happy ga undali, Lakshmi. Not just today,
+                    not just on your birthday, but every single day.
+                    Life lo entha kastam vachina, you should always find
+                    a reason to smile. Never settle for less than the
+                    happiness you deserve.
+                </p>
+
+                <p>
+                    If I could ask God for just one thing today,
+                    it wouldn't be to bring you back into my life.
+                    It would be to keep you safe, protect your smile,
+                    fulfil your dreams, and give you a beautiful life.
+                </p>
+
+                <p>
+                    Maybe some people are meant to stay, and some are only
+                    meant to leave behind memories and lessons.
+                    I don't know which one I was in your story.
+                    But I'll always be grateful that, at one point,
+                    I got to know someone like you.
+                </p>
+
+                <p class="special-line">
+                    Happy Birthday once again, Meri Lakshmi. ❤️
+                </p>
+
+                <p>
+                    Take care of yourself, keep smiling, and never let
+                    the world take away the beautiful person you are.
+                </p>
+
+                <p class="letter-signoff">
+                    With all the love, prayers, and regrets that words
+                    can never fully express. ❤️✨
+                </p>
+
+            </div>
+
+            <button class="primary-button" onclick="goTo('envelope')">
+                One Last Surprise 💌
+            </button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 7: FINAL ENVELOPE -->
+    <section class="page envelope-page" id="envelope">
+        <div class="section-content">
+
+            <p class="eyebrow">A FINAL LITTLE MESSAGE</p>
+            <h1>One Last Little Surprise 💌</h1>
+
+            <p class="subtitle">
+                Open your special birthday letter.
+            </p>
+
+            <button class="envelope-button" id="envelopeButton" onclick="openEnvelope()">
+                <span class="envelope-icon">💌</span>
+                <span>Open your letter</span>
+            </button>
+
+            <div class="final-note" id="finalNote">
+                <h2>Happy Birthday, Lakshmi! ❤️</h2>
+
+                <p>
+                    May this year bring you endless smiles,
+                    unforgettable moments and everything
+                    your heart wishes for.
+                </p>
+
+                <h3>Stay Happy Always! 💗</h3>
+            </div>
+
+            <button class="text-button" onclick="goTo('welcome')">
+                Start Again ❤️
+            </button>
+
+        </div>
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
